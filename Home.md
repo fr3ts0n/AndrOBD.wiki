@@ -1,5 +1,5 @@
 #AndrOBD
-Android OBD diagnostics with any ELM327 adapter
+Android OBD diagnostics with any ELM327 bluetooth adapter
 
 ![AndrOBD](https://github.com/fr3ts0n/AndrOBD/blob/master/manual/screenshots/androbd.png)
 ![AndrOBD](https://github.com/fr3ts0n/AndrOBD/blob/master/manual/screenshots/obd_menu.png)
