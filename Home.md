@@ -1,4 +1,3 @@
-Welcome to the AndrOBD wiki ...
 #AndrOBD
 Android OBD diagnostics with any ELM327 adapter
 
