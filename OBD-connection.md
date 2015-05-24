@@ -7,9 +7,8 @@ Right after starting the app you will be asked to allow bluetooth connection.
 
 After confirming these access rights you will be prompted to select your paired bluetooth OBD adapter.
 
-```
-Please note that in order to connect to the vehicle the OBD bluetooth adapter has to be plugged in, and the vehicle ignition has to be turned on.
-```
+> Please note that in order to connect to the vehicle the OBD bluetooth adapter has to be plugged in, and the vehicle ignition has to be turned on.
+
 
  
 ## DEMO mode
