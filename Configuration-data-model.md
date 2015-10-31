@@ -177,3 +177,9 @@ formula
 **label**
 - Description label text for data item display
 
+### Data extraction from communication buffer: 
+
+RAW numeric data is extracted from buffer as follows:
+                  
+`  RAW value = (int)( buffer[ofs]...buffer[ofs+len] ) >> bit_ofs & ((1 << bit_len)-1) & bit_mask`
+
