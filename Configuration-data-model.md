@@ -148,6 +148,15 @@ response.
 **len**
 - Length of data item in bytes within PID response payload data
 
+**bit_ofs**
+- Bit offset (LSB) of relevant data within above bytes
+
+**bit_length**
+- Number of relevant bits within above bytes
+
+**bit_mask**
+- Mask of relevant bits within above bytes
+
 **formula**
 - Textual ID of data conversion to be used. 
 - See CONVERSION_ID
