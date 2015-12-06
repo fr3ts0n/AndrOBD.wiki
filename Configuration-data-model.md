@@ -174,6 +174,9 @@ formula
 - if not specified, limits are calculated automatically from conversion
 formula
 
+**mnemonic**
+- name of data item for label text translations (and named responses)
+
 **label**
 - Description label text for data item display
 
