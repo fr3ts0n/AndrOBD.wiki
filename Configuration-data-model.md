@@ -38,11 +38,11 @@ following conversion types are available:
 
 **PCODELIST**
 - Conversion of OBD P/I-Fault code numbers to it's fault description. 
-- Field Parametrs: *path to codelist file*[[;*path to codelist file*]...]
+- Field Parameters: *name of resource bundle*
 
 **CODELIST**
 - Conversion from any numerical code number to it's fault description. 
-- Field Parametrs: *path to codelist file*[[;*path to codelist file*]...]
+- Field Parameters: *name of resource bundle*
 
 **ASCII**
 - Conversion from protocol buffer to ASCII string
