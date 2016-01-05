@@ -1,30 +1,10 @@
 Configuration data: 
 ===================
 
-The data model is split into 3 different files, which are all in
+The data model is split into 2 different files, which are all in
 tab-delimited csv format:
--   code lists
 -   Data conversions
 -   Data items / PIDs
-
-
-
-Code lists: 
------------
-
-Code list definitions contain all data to convert a reported DFC
-(Diagnostic Fault Code) into it's meaningful text description. It is
-basically just a mapping list of P/I-Code numbers to their descriptions.
-
-### Code list data fields: 
-
-Since it is just a 2-field list, the columns do not have a header.
-
-**Column  1**
-- DFC number
-
-**Column 2**
-- DFC description
 
 
 Conversions: 
