@@ -9,5 +9,5 @@ In order to display OBD data:
 * select data items to be displayed
 * change to corresponding graph display
 
-> `If you intend to use the dashboard or HUD display, please ensure that your device and data display does not destruct you from driving safely!`
+>`If you intend to use the dashboard or HUD display, please ensure that your device and data display does not distract you from driving safely!`
 
