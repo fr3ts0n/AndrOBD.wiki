@@ -3,7 +3,7 @@ Recorded data can be exported to a CSV export file from the chart display view.
 
 All data which has been selected for chart display will be exported to a CSV text file by pressing the SHARE button (or selecting menu item "SHARE", if button is not shown on your device)
 
-This generates a CSV text file, which can then be shared via Bluetooth, Mail, File sharing client etc.
+This generates a CSV text file, which then can be shared via Bluetooth, Mail, File sharing client etc.
 
 The file is located in following directory:
 > \<AndrOBD data directory\>/csv/
