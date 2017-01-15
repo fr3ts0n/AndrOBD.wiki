@@ -1,7 +1,7 @@
 # CSV data export
 Recorded data can be exported to a CSV export file from the chart display view.
 
-All data which has been selected for graph display will be exported to a CSV text file by pressing the SHARE button (or selecting menu item "SHARE", if button is not shown on your device)
+All data which has been selected for chart display will be exported to a CSV text file by pressing the SHARE button (or selecting menu item "SHARE", if button is not shown on your device)
 
 This generates a CSV text file, which can then be shared via Bluetooth, Mail, File sharing client etc.
 
