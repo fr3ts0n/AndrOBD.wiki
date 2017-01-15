@@ -35,5 +35,7 @@ Measured data can also be shared in CSV format.
 In order to share CSV:
 * select data items to be shared
 * change to __Chart__ display
-* select share icon
+* select share icon  
+
+Find more details [[here|CSV data export]]
 
