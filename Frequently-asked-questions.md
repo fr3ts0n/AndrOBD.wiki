@@ -1,4 +1,4 @@
-##No data display after update to new version
+## No data display after update to new version
 
 ### Affected Updates:
 * V1.2.7 -> V1.2.8 
