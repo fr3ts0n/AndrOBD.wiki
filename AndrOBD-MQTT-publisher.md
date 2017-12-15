@@ -3,11 +3,17 @@ AndrOBD shall be extended with a feature to publish a selectable set of OBD data
 The published measurement data shall be usable in various home automation systems.
 
 ### Architecture
-- The extension shall be installable AS a separate apk package.
+- The extension shall be installable as a separate apk package.
 
-- The extension will NOT be executable as standalone application
+- The extension will NOT be executable as stand alone application
+
+- The extension package will be invoked and utilized by the AndrOBD application
 
 - The operation of AndrOBD shall NOT be dependent on the existence of the extension package.
+
+- All configuration activity concerning the extended functionality shall be handled by the extension package
+
+- Storage of configuration settings concerning the extended functionality shall be stored with the extension package.
 
 ## Functionality
 - The AndrOBD MQTT publisher shall forward OBD vehicle data gathered from AndrOBD to a configurable MQTT server.
@@ -33,7 +39,7 @@ The published measurement data shall be usable in various home automation system
 - These message names  shall be prefixed by the configured MQTT message prefix.
 
 #### Values
-Data item values shall be published in the dimensions, resolution and measurement units as they are shown in AndrOBD data display.
+- Data item values shall be published in the dimensions, resolution and measurement units as they are shown in AndrOBD data display.
 
 - Data item values shall be published with the most current measurement of corresponding OBD data items  
 
