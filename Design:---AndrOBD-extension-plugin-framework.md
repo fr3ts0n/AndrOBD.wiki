@@ -1,4 +1,4 @@
-# Design - AndrOBD extension plugin framework
+# Design: AndrOBD extension plugin framework
 
 This document describes the concept of a generic extension plugin framework for AndrOBD application.
 
@@ -32,7 +32,7 @@ skinparam componentStyle uml2
 
 set namespaceSeparator ::
 
-package com.fr3ts0n.plugin {
+package com.fr3ts0n.androbd.plugin {
 
  abstract class Plugin {
 
@@ -90,7 +90,7 @@ package "aa.bb.cc.mqttpublisher" as mqttpublisher {
 
  -->
 
-<img src="./Pictures/100000000000034B00000140B2B294D0FACEFD2D.png" width="642" height="243" />
+<img src="./Pictures/100000000000034B00000140FC20DF1B1A93F44B.png" width="642" height="243" />
 
 <!--
 
@@ -101,7 +101,7 @@ package "aa.bb.cc.mqttpublisher" as mqttpublisher {
 
 All classes and interfaces of the plugin framework shall be located in the package:
 
--   com.fr3ts0n.plugin
+-   com.fr3ts0n.androbd.plugin
 
 The package shall contain:
 
@@ -114,7 +114,7 @@ The package shall contain:
 
 The host application (AndrOBD) shall use- and adapt to the plugin handler class:
 
--   com.fr3ts0n.plugin.PluginHandler
+-   com.fr3ts0n.androbd.plugin.PluginHandler
 
 <span id="anchor-5"></span>Extension plugins
 --------------------------------------------
@@ -123,7 +123,7 @@ AndrOBD extension plugin implementations shall be located it their corresponding
 
 In order to implement above requirements, AndrOBD extension plugins shall extend the abstract class:
 
--   com.fr3ts0n.plugin.Plugin.
+-   com.fr3ts0n.androbd.plugin.Plugin.
 
 <span id="anchor-6"></span>Design
 =================================
@@ -135,7 +135,7 @@ In order to implement above requirements, AndrOBD extension plugins shall extend
 
 Every extension plugin shall identify itself with a response to a system broadcast intent of:
 
--   com.fr3ts0n.plugin.Plugin.IDENTIFY
+-   com.fr3ts0n.androbd.plugin.Plugin.IDENTIFY
 
 #### <span id="anchor-9"></span>Actions:
 
@@ -230,7 +230,7 @@ This feature bit bit indicates that the plugin supports a configuration (dialog)
 
 This feature contains handling of following intended action notifications:
 
--   com.fr3ts0n.plugin.Plugin.CONFIGURE
+-   com.fr3ts0n.androbd.plugin.Plugin.CONFIGURE
 
 ##### <span id="anchor-16"></span>Actions:
 
@@ -300,7 +300,7 @@ The extension plugin supports a manual trigger of it's intended action (in examp
 
 This feature contains handling of following intended action notifications:
 
--   com.fr3ts0n.plugin.Plugin.ACTION
+-   com.fr3ts0n.androbd.plugin.Plugin.ACTION
     Manual trigger the intended action of the extension plugin
 
 ##### <span id="anchor-18"></span>Actions:
@@ -355,9 +355,9 @@ The plugin supports handling of data item list and data value updates.
 
 This feature contains handling of following intended action notifications:
 
--   com.fr3ts0n.plugin.Plugin.DATALIST
+-   com.fr3ts0n.androbd.plugin.Plugin.DATALIST
     Notification of available data items in current service
--   com.fr3ts0n.plugin.Plugin.DATA
+-   com.fr3ts0n.androbd.plugin.Plugin.DATA
     Notification of data value updates
 
 ##### <span id="anchor-20"></span>Actions
@@ -481,7 +481,7 @@ end
 
  -->
 
-<img src="./Pictures/10000000000002BC0000045D8616BE183D401A44.png" width="606" height="885" />
+<img src="./Pictures/10000000000002BC0000045D8616BE183D401A44.png" width="608" height="971" />
 
 <!--
 
@@ -500,9 +500,9 @@ This data provisioning works similar to the DATA\_UPDATE feature, but into the o
 
 This feature uses identical intent actions and data formats as the DATA\_UPDATE feature, but into the opposite direction.
 
--   com.fr3ts0n.plugin.Plugin.DATALIST
+-   com.fr3ts0n.androbd.plugin.Plugin.DATALIST
     Notification of available data items
--   com.fr3ts0n.plugin.Plugin.DATA
+-   com.fr3ts0n.androbd.plugin.Plugin.DATA
     Notification of data value updates
 
 DATA\_PROVISION intents shall be sent by the extension plugin only, if the host application indicated the DATA\_UPDATE feature to be supported!
@@ -584,7 +584,7 @@ end
 AndrOBD shall implement a handler to handle a indefinite number of extension plugins.
 
 AndrOBD shall identify all installed extension plugins by sending a broadcast intent for action:
-com.fr3ts0n.plugin.Plugin.IDENTIFY
+com.fr3ts0n.androbd.plugin.Plugin.IDENTIFY
 
 AndrOBD shall collect the response information to this request and visualize the existence of the identified plugins.
 
