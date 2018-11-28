@@ -1,7 +1,7 @@
 # AndrOBD
 Connect to your car's OBD system
 
-[AndrOBD app](https://f-droid.org/repository/browse/?fdfilter=androbd&fdid=com.fr3ts0n.ecu.gui.androbd) is now available for installation via [F-Droid](https://f-droid.org/) ...
+[AndrOBD app](https://f-droid.org/en/packages/com.fr3ts0n.ecu.gui.androbd/) is now available for installation via [F-Droid](https://f-droid.org/) ...
 
 Use your phone/tablet to connect to your car's on-board diagnostics system via any ELM327 adapter via:
 * Bluetooth
