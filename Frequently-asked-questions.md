@@ -1,3 +1,5 @@
+# Frequently asked questions
+
 ## No data display after update to new version
 
 ### Affected Updates:
@@ -15,3 +17,29 @@ There are several cheap, chinese ELM327 clone adapters out there which behave ra
 There is a workaround for this problem, to disable issuing the ATZ command at initialisation. This prevents the corruption of bluetooth connection by the adapter and makes the adapter usable.
 
 For detailed description please see posts / comments on [Issue #52](https://github.com/fr3ts0n/AndrOBD/issues/52)
+
+## Compatibility of AndrOBD-Plugins and AndrOBD
+
+Plugin support was initially introduced in **AndrOBD V2.0.0**.
+However, this was only a partial implementation of the [design specification](https://github.com/fr3ts0n/AndrOBD/wiki/Design:---AndrOBD-extension-plugin-framework) to support data consumer plugins.
+
+The full [design specification](https://github.com/fr3ts0n/AndrOBD/wiki/Design:---AndrOBD-extension-plugin-framework), which also includes support for data provision plugins, was implemented with **AndrOBD V2.1.0**
+
+Following is a compatibilty matrix for all AndrOBD plugins:
+
+| Plugin         | Version | Android >= | AndrOBD >= |
+| ---            | :-:     | :-:        | :-:        |
+| MqttPublisher  | V1.0.3  | V4.1       | V2.0.0     |
+| GpsProvider    | V1.0.3  | V4.1       | V2.1.0     |
+| SensorProvider | V1.0.3  | V4.1       | V2.1.0     |
+
+## Plugin not detected by AndrOBD
+
+In order for AndrOBD to detect- and operate plugins correctly:
+
+* [x] Plugin must be installed
+* [x] Plugin must match above compatibility table
+* [x] Plugin must be initially started once in the system
+* [x] Required system permissions must be granted
+* [x] System permission to run plugin in background must be granted
+  * This permission may also be limited by supplemental apps (i.e. DuraSpeed, etc.)
