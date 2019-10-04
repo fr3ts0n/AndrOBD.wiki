@@ -149,7 +149,7 @@ response.
 #### formula
 
 - Textual ID of data conversion to be used.
-- See [[CONVERSION_ID]]
+- See [CONVERSION_ID](#CONVERSION_ID)
 
 #### format
 
