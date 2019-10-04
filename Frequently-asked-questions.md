@@ -2,8 +2,9 @@
 
 ## No data display after update to new version
 
-### Affected Updates:
-* V1.2.7 -> V1.2.8 
+### Affected Updates
+
+* V1.2.7 -> V1.2.8
 * V1.3.2 -> V1.3.3
 
 Between above versions the assignment of settings "Data items to display" to PIDs has changed.
@@ -14,6 +15,7 @@ If you see an empty data list with status connected, please clear application da
 There are several cheap, chinese ELM327 clone adapters out there which behave rather strange on new connection attempts. They loose bluetooth connection with the issue of an ATZ initialization comand.
 
 ### Workaround
+
 There is a workaround for this problem, to disable issuing the ATZ command at initialisation. This prevents the corruption of bluetooth connection by the adapter and makes the adapter usable.
 
 For detailed description please see posts / comments on [Issue #52](https://github.com/fr3ts0n/AndrOBD/issues/52)
@@ -43,3 +45,12 @@ In order for AndrOBD to detect- and operate plugins correctly:
 * [x] Required system permissions must be granted
 * [x] System permission to run plugin in background must be granted
   * This permission may also be limited by supplemental apps (i.e. DuraSpeed, etc.)
+
+## Support of USB ELM adapters
+
+### What you have to do to use a USB adapter is
+
+* plug in your USB adapter and confirm the automatic start of AndrOBD
+* select your USB adapter
+
+All the rest ist identical to BT adapters :+1:

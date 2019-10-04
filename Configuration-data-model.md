@@ -1,14 +1,12 @@
-Configuration data: 
-===================
+# Configuration data
 
 The data model is split into 2 different files, which are all in
 tab-delimited csv format:
--   Data conversions
--   Data items / PIDs
 
+- Data conversions
+- Data items / PIDs
 
-Conversions: 
-------------
+## Conversions
 
 The conversion data contains all information which is required to
 convert a incoming data value into a physical, or textual representation
@@ -18,86 +16,93 @@ there are different measurement systems used around the world, so
 following, most common measurement systems are supported: metric and
 imperial.
 
-
-
-### Conversion types: 
+### Conversion types
 
 In order to convert protocol data into numerical, or textual values,
 following conversion types are available:
 
-**LINEAR**
+#### LINEAR
+
 - Linear numeric conversion to calculate physical values
 
-**HASH**
-- Conversion of numeric values to descriptive state messages. 
-- Field Parameters needs to contain: *value*=*state text*[[;*value*=*state text*]...]
+#### HASH
 
-**BITMAP**
-- Conversion of bit masked values to descriptive bit states. 
-- Field Parameters needs to contain: *bit position*=*state text*[[;*bit position*=*state text*]...]
+- Conversion of numeric values to descriptive state messages.
+- Field Parameters needs to contain: #### value*=*state text*[[;*value*=state text]...]
 
-**PCODELIST**
-- Conversion of OBD P/I-Fault code numbers to it's fault description. 
-- Field Parameters: *name of resource bundle*
+#### BITMAP
 
-**CODELIST**
-- Conversion from any numerical code number to it's fault description. 
-- Field Parameters: *name of resource bundle*
+- Conversion of bit masked values to descriptive bit states.
+- Field Parameters needs to contain: #### bit position*=*state text*[[;*bit position*=state text]...]
 
-**ASCII**
+#### PCODELIST
+
+- Conversion of OBD P/I-Fault code numbers to it's fault description.
+- Field Parameters: #### name of resource bundle
+
+#### CODELIST
+
+- Conversion from any numerical code number to it's fault description.
+- Field Parameters: #### name of resource bundle
+
+#### ASCII
+
 - Conversion from protocol buffer to ASCII string
 
+### Conversion data fields
 
+#### CONVERSION_ID
 
-### Conversion data fields: 
-
-**CONVERSION_ID**   
 - Textual ID of this conversion, which is used as reference for data items to be used
 
-**TYPE**             
+#### TYPE
+
 - Textual ID of the type of conversion. See description of conversion types below ...
 
-**VARIANT**          
+#### VARIANT
+
 - ID of variants to the selected conversion type (currently unused, always 0)
 
-**SYSTEM**           
+#### SYSTEM
+
 - System of measurement: METRIC / IMPERIAL.
 
-**FACT**             
+#### FACT
+
 - factor for numeric calculation
 
-**DIV**              
+#### DIV
+
 - divider for numeric calculation
 
-**OFFS**             
+#### OFFS
+
 - offset for numeric calculation
 
-**PhOf**             
+#### PhOf
+
 - physical offset for numeric calculation
 
-**UNIT**             
+#### UNIT
+
 - physical unit representation
 
-**Remark**           
+#### Remark
+
 - remarks to this data conversion
 
-**Parameters**       
+#### Parameters
+
 - parameter data for non linear/numeric conversions (like state lists, bit descriptions, etc.)
-- in csv list format: *key*=*value*[[;*key*=*value*]...]
+- in csv list format: #### key*=*value*[[;*key*=value]...]
 
-
-### Linear Numeric conversion calculation: 
+### Linear Numeric conversion calculation
 
 All linear conversion items are calculated using following formula:
 
+`physicalValue = (rawValue + #### OFFS** ) * **FACT** / **DIV** + **PhOf`
 
-                   
-`  physicalValue = (rawValue + **OFFS** ) * **FACT** / **DIV** + **PhOf**`
-
-
-
-Data items / PIDs: 
-------------------
+## Data items / PIDs
 
 Data item / PID definitions contain all information to extract certain
 data elements out of the received communication data buffer like OBD
@@ -109,60 +114,69 @@ Since OBD pids may contain more information, than just one measurement,
 multiple data items may be extracted/displayed fromout one PID data
 response.
 
+### Data items / PIDs data fields
 
+#### svc
 
-
-### Data items / PIDs data fields: 
-
-**svc**
 - OBD service(s), which this data item is valid for.
 . comma separated list of HEX numbers
 
-**pid**
+#### pid
+
 - OBD PID number which this data item is contained.
 - Single HEX PID number
 
-**ofs**
+#### ofs
+
 - Offset (in bytes) where this data is located within PID response payload data
 
-**len**
+#### len
+
 - Length of data item in bytes within PID response payload data
 
-**bit_ofs**
+#### bit_ofs
+
 - Bit offset (LSB) of relevant data within above bytes
 
-**bit_length**
+#### bit_length
+
 - Number of relevant bits within above bytes
 
-**bit_mask**
+#### bit_mask
+
 - Mask of relevant bits within above bytes
 
-**formula**
-- Textual ID of data conversion to be used. 
-- See CONVERSION_ID
+#### formula
 
-**format**
+- Textual ID of data conversion to be used.
+- See [[CONVERSION_ID]]
+
+#### format
+
 - Data display format definition (printf syntax)
 
-**min**
+#### min
+
 - Minimum limit of value
 - if not specified, limits are calculated automatically from conversion
 formula
 
-**max**
+#### max
+
 - Maximum limit of value
 - if not specified, limits are calculated automatically from conversion
 formula
 
-**mnemonic**
+#### mnemonic
+
 - name of data item for label text translations (and named responses)
 
-**label**
+#### label
+
 - Description label text for data item display
 
-### Data extraction from communication buffer: 
+### Data extraction from communication buffer
 
 RAW numeric data is extracted from buffer as follows:
-                  
-`  RAW value = (int)( buffer[ofs]...buffer[ofs+len] ) >> bit_ofs & ((1 << bit_len)-1) & bit_mask`
 
+`RAW value = (int)( buffer[ofs]...buffer[ofs+len] ) >> bit_ofs & ((1 << bit_len)-1) & bit_mask`

@@ -1,5 +1,6 @@
-Data customization: 
+Data customization
 ===================
+
 Data customisation is a feature which I recommend be used by advanced
 AndrOBD users only, because inconsistencies in customisation data may
 create inconsistent output or even lead to a program crash. So, if you
@@ -9,18 +10,20 @@ if you don't ;-)
 Before modifying the files, please read the chapter 'Configuration data'
 carefully.
 
-Purpose: 
+Purpose
 --------
+
 The purpose of data customization is to allow users to:
--   add new custom PIDs / data items if they are not covered yet
--   use custom data conversions / scaling
--   overrule existing PIDs / data items / conversions
--   add new custom fault codes if they are not covered yet
--   overrule existing fault codes with custom descriptions
 
+- add new custom PIDs / data items if they are not covered yet
+- use custom data conversions / scaling
+- overrule existing PIDs / data items / conversions
+- add new custom fault codes if they are not covered yet
+- overrule existing fault codes with custom descriptions
 
-How to customize: 
+How to customize
 -----------------
+
 The customization is done by loading additional configuration data files
 into the existing data model. These files have to be stored on your
 device (i.e. /sdcard/com.fr3ts0n.ecu.gui.androbd/custom/) and may be

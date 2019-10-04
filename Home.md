@@ -1,9 +1,11 @@
 # AndrOBD
+
 Connect to your car's OBD system
 
 [AndrOBD app](https://f-droid.org/en/packages/com.fr3ts0n.ecu.gui.androbd/) is now available for installation via [F-Droid](https://f-droid.org/) ...
 
 Use your phone/tablet to connect to your car's on-board diagnostics system via any ELM327 adapter via:
+
 * Bluetooth
 * USB
 * Wifi
@@ -16,14 +18,16 @@ Use your phone/tablet to connect to your car's on-board diagnostics system via a
 ![AndrOBD](https://github.com/fr3ts0n/AndrOBD/blob/master/manual/screenshots/clear_codes.png)
 ![AndrOBD](https://github.com/fr3ts0n/AndrOBD/blob/master/manual/screenshots/obd_headup.png)
 
-# OBD Features
+## OBD Features
+
 * Read fault codes
 * Clear fault codes
 * Read/record live data
 * Read freeze frame data
 * Read vehicle info data
 
-# Additional features
+## Additional features
+
 * Save recorded data
 * Load recorded data (for analysis)
 * CSV export
