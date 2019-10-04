@@ -1,6 +1,6 @@
-# Configuration data
+# OBD data model
 
-The data model is split into 2 different files, which are all in
+The OBD data model is split into 2 different files, which are all in
 tab-delimited csv format:
 
 - Data conversions
