@@ -1,5 +1,18 @@
 # Frequently asked questions
 
+## Build problems - Could not resolve project :plugin
+
+Since Version 2.1.0 the `plugin` module is organized as a GIT submodule to allow shared usage of the same library between AndrOBD and AndrOBD-plugin project.
+Because of this either repo (AndrOBD, AndrOBD-plugins) have to be cloned with the git option `--recurse submodules`.
+
+So, in order to build the AndrOBD project please perform following sequence:
+
+```bash
+git clone https://github.com/fr3ts0n/AndrOBD.git --recurse-submodules
+```
+
+If you now open the project with AndroidStudio it can be built without problems
+
 ## No data display after update to new version
 
 ### Affected Updates
