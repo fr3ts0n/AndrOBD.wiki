@@ -1,5 +1,20 @@
 # Frequently asked questions
 
+## Activation of AndrOBD **DEMO mode**
+
+In order to allow demonstrations and app feature testing without the availability of any OBD adapter and/or vehicle connection, 
+AndrOBD supports a **DEMO mode**. 
+In this mode AndrOBD simulates some basic vehicle Features.
+
+### Activation
+
+- Turn **OFF** Android Bluetooth connections
+- Ensure in AndrOBD settings: **OBD Settings -> Adapter type** is set to **Bluetooth**
+- (Re-)Start AndrOBD
+  - Answer to **reject bluetooth access**
+
+Now AndrOBD indicates- and runs in **DEMO mode**!
+
 ## Build problems - Could not resolve project :plugin
 
 Since Version 2.1.0 the `plugin` module is organized as a GIT submodule to allow shared usage of the same library between AndrOBD and AndrOBD-plugin project.
