@@ -38,4 +38,4 @@ With access rights granted AndrOBD stores log files in a subdirectory on your pr
 The detail level of the logged debug information can be adjusted in the `Settings > Development options > Logging level`.
 
 * By default the detail level is set to **INFO**.
-* Preferred detail level for issue analysis is **DEBUG**. (Since V1.5.0 this level is called **FINE**)
+* Preferred detail level for issue analysis is **FINE**. (Up to V1.5.0 this level was called **DEBUG**)
