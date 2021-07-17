@@ -82,3 +82,22 @@ In order for AndrOBD to detect- and operate plugins correctly:
 * select your USB adapter
 
 All the rest ist identical to BT adapters :+1:
+
+## Will AndrOBD support additional (NON OBD) sensor data?
+
+### Short Answer: No!
+
+### Long Answer
+
+The OBD protocol is mandated by government to be supported by every road vehicle, but only for control units which are relevant for exhaust emissions.
+
+The OBD protocol and data mapping is standardized for all vehicles, unlike all other diagnostic protocols and data items (i.e.: ABS, body, suspension, etc.) which are specific to the vehicle OEMs / types.
+
+AndrOBD does support the OBD protocol only, and therefore is limited to emissions related data as well.
+- Any support for additional diagnostic data within AndrOBD would:
+  - Require OEM internal documentation about diagnostic data mapping and scaling
+    - and/or a huge amount of time for reverse engineering, and testing of these
+  - Require to change to a full time, closed source, pay app project, to pay off above efforts.
+  - Make the app OEM specific (at least extensions)
+
+Since I prefer AndrOBD development to stay a open source spare time project, I don't see a chance to implement any additional protocols / ECU data.
