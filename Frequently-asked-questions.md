@@ -62,6 +62,9 @@ Following is a compatibilty matrix for all AndrOBD plugins:
 | MqttPublisher  | V1.0.3  | V4.1       | V2.0.0     |
 | GpsProvider    | V1.0.3  | V4.1       | V2.1.0     |
 | SensorProvider | V1.0.3  | V4.1       | V2.1.0     |
+| MqttPublisher  | V1.1.0  | V4.1       | V2.4.0     |
+| GpsProvider    | V1.1.0  | V4.1       | V2.4.0     |
+| SensorProvider | V1.1.0  | V4.1       | V2.4.0     |
 
 ## Plugin not detected by AndrOBD
 
@@ -73,6 +76,8 @@ In order for AndrOBD to detect- and operate plugins correctly:
 * [x] Required system permissions must be granted
 * [x] System permission to run plugin in background must be granted
   * This permission may also be limited by supplemental apps (i.e. DuraSpeed, etc.)
+* [x] Android >= 10 : System permission to "Show PopUp screens in background" must be granted
+  * Without this permission plugin configuration can not be initiated from AndrOBD
 
 ## Support of USB ELM adapters
 
