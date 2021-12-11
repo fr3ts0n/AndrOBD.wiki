@@ -18,6 +18,9 @@ Selected customization values are stored within the program preferences and re-u
 
 Data display customisation can be selected by **long pressing the gauge display** of a single data item. The customisation dialog allows you to select the MIN/MAX display range and display color of seleted data item
 
+![Gauge display](./Pictures/GaugeDisplay.png)
+![Gauge display](./Pictures/CustomizeDisplay.png)
+
 # Data customization
 
 Data customisation is a feature which I recommend be used by advanced
