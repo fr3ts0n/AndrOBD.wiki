@@ -1,3 +1,23 @@
+# Data display customization
+
+The display of OBD data items is automatically preset to:
+- Data item color based on OBD PID
+- Data MIN/MAX display range based on
+  - PID data range / resolution
+  - Static csv configuration (pids.csv)
+
+## Customization dialog
+
+Since AndrOBD version V2.5.0 following display parameters of each data item can be customized/personalized at program runtime. 
+- Display color
+- Display MIN/MAX data range
+
+Selected customization values are stored within the program preferences and re-used for further app runs.
+
+### How to customize ...
+
+Data display customisation can be selected by **long pressing the gauge display** of a single data item. The customisation dialog allows you to select the MIN/MAX display range and display color of seleted data item
+
 # Data customization
 
 Data customisation is a feature which I recommend be used by advanced
