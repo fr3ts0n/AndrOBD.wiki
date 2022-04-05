@@ -2,7 +2,7 @@
 
 ## Wifi ELM adapters
 
-In Order to use AnrOBD with Wifi based ELM OBD adapters please select following in your AndrOBD settings:
+In Order to use AnrdOBD with Wifi based ELM OBD adapters please select following in your AndrOBD settings:
 
 Settings -> OBD settings:
 
