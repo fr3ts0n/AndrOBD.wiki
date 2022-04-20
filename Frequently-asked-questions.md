@@ -28,6 +28,18 @@ git clone https://github.com/fr3ts0n/AndrOBD.git --recurse-submodules
 
 If you now open the project with AndroidStudio it can be built without problems
 
+## What programming languages can be used for contributions?
+
+### AndrOBD app & plugins
+
+The AndrOBD project is set up as a **Java** based project to be used in AndroidStudio.
+
+Since Version 2.0 the project also supports **Kotlin** files, since this is used in the SpeedView gauge libraries.
+
+### Sub-Project: library
+
+Because of the sub-project **library** is a plain, **generic java** library without any dependency to Android or any other OS environment, I would prefer to keept that sub-project to plain, generic Java.
+
 ## No data display after update to new version
 
 ### Affected Updates
