@@ -38,7 +38,7 @@ Since Version 2.0 the project also supports **Kotlin** files, since this is used
 
 ### Sub-Project: library
 
-Because of the sub-project **library** is a plain, **generic java** library without any dependency to Android or any other OS environment, I would prefer to keept that sub-project to plain, generic Java.
+Because of the sub-project **library** is a plain, **generic java** library without any dependency to Android or any other OS environment, I would prefer to keep that sub-project to plain, generic Java.
 
 ## No data display after update to new version
 
