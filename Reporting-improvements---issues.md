@@ -37,5 +37,17 @@ With access rights granted AndrOBD stores log files in a subdirectory on your pr
 
 The detail level of the logged debug information can be adjusted in the `Settings > Development options > Logging level`.
 
+Available logging level are:
+
+- **OFF** is a special level that can be used to turn off logging.
+- **SEVERE** is a message level indicating a serious failure.
+- **WARNING** is a message level indicating a potential problem.
+- **INFO** is a message level for informational messages.
+- **CONFIG** is a message level for static configuration messages.
+- **FINE** is a message level providing tracing information.
+- **FINER** indicates a fairly detailed tracing message.
+- **FINEST** indicates a highly detailed tracing message.
+- **ALL** indicates that all messages should be logged.
+
 * By default the detail level is set to **INFO**.
-* Preferred detail level for issue analysis is **FINE**. (Up to V1.5.0 this level was called **DEBUG**)
+* Preferred detail level for issue analysis is **FINE**.
