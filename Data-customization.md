@@ -5,12 +5,15 @@ The display of OBD data items is automatically preset to:
 - Data MIN/MAX display range based on
   - PID data range / resolution
   - Static csv configuration (pids.csv)
+- Data request update period
+  - Static csv configuration (pids.csv)
 
 ## Customization dialog
 
 Since AndrOBD version V2.5.0 following display parameters of each data item can be customized/personalized at program runtime. 
 - Display color
 - Display MIN/MAX data range
+- Data request update period
 
 Selected customization values are stored within the program preferences and re-used for further app runs.
 
