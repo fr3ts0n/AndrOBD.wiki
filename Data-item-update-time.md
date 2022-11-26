@@ -55,7 +55,7 @@ The feature of PID prioritization does hold back requests of lower priority to a
 
 ## Configuration
 
-In detail, AndrOBD allows to set a desired data refresh time for each data item. Many of these data items are already pre-set with some (hopefully sensible) values, but can be customized individually using the dialog for data item customisation.
+In detail, AndrOBD allows to set a desired data refresh time for each data item. Many of these data items are already pre-set with some (hopefully sensible) values, but can be customized individually using the dialog [Data item customization](https://github.com/fr3ts0n/AndrOBD/wiki/Data-customization#data-display-customization).
 
 ## Algorithm
 
