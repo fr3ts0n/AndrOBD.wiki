@@ -15,6 +15,28 @@ In this mode AndrOBD simulates some basic vehicle Features.
 
 Now AndrOBD indicates- and runs in **DEMO mode**!
 
+## AndrOBD gets "stuck" in **DEMO mode**
+
+Since V2.7.x AndrOBD is built / targeted to Android 16 (SDK36). 
+This change/update implied a complete different behaviour of Bluetooh 
+permission handling.
+
+Due to this permission handling there are currently cases, where AndrOBD gets 
+"stuck" in Demo mode instead of connecting to a bluetooth adapter.
+
+### Workaround
+
+- open app
+- grant requested nearby device permission
+- quit the app by using the back button
+- open it again
+- grant requested location permission
+- go to the settings page and tap force close 
+  (this has to be done or the app will stuck in demo mode)
+
+After above sequence:
+- opening the app will now connect to bluetooth device
+
 ## Build problems - Could not resolve project :plugin
 
 Since Version 2.1.0 the `plugin` module is organized as a GIT submodule to allow shared usage of the same library between AndrOBD and AndrOBD-plugin project.
