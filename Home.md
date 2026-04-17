@@ -8,7 +8,7 @@ Use your phone/tablet to connect to your car's on-board diagnostics system
 with any ELM327 compatible adapter via:
 
 * Bluetooth
-* BLE
+* Bluetooth Low Energy (BLE)
 * USB
 * Wifi
 
