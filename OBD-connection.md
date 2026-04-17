@@ -2,6 +2,7 @@
 
 AndrOBD supports OBD connection via following ELM327 compatible adapter types
 - Bluetooth
+- Bluetooth Low Energy (BLE)
 - WIFI / Network
 - USB
 
@@ -18,6 +19,17 @@ Right after starting the app you will be asked to allow bluetooth connection.
 ![Bluetooth connection](https://github.com/fr3ts0n/AndrOBD/blob/master/manual/screenshots/bt_request.png)
 
 After confirming these access rights you will be prompted to select your paired bluetooth OBD adapter.
+
+# Bluetooth Low Energy (BLE)
+
+In order to connect to a ELM BLE adapter you have to ensure following AndrOBD settings to be matching your adapter:
+- Settings -> OBD settings -> Adapter type -> BLE
+
+Right after starting the app you will be asked to allow BLE connection.
+
+![Bluetooth connection](https://github.com/fr3ts0n/AndrOBD/blob/master/manual/screenshots/bt_request.png)
+
+After confirming these access rights you will be prompted to select your BLE OBD adapter.
 
 # WIFI network
 
