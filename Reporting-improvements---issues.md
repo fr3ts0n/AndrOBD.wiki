@@ -31,7 +31,8 @@ In order to allow AndrOBD to store log files for analysis you will have to grant
 You will be asked for this permission on initial start of the app. 
 This setting may be changed at any time in the app properties within the system settings.
 
-With access rights granted AndrOBD stores log files in a subdirectory on your primary storage device. (com.fr3ts0n.ecu.gui.androbd/log/AndrOBD.log.*)
+With access rights granted AndrOBD stores log files in a subdirectory on your primary storage device. 
+(Android/data/com.fr3ts0n.ecu.gui.androbd/files/log/AndrOBD.log.*)
 
 ### Log detail level
 
